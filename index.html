@@ -6,13 +6,13 @@
     <link rel="stylesheet" href="style/style00.css">
 </head>
 <style>
-    *{margin: 0; padding: 0; box-sizing: border-box;}
     body {
         display: flex;
         flex-direction: column;
         align-items: center;
         padding: var(--padtop) var(--padside);
     }
+    /*head & foot*/
     header {
         width: 100%;
         max-width: var(--mainwidth);
@@ -37,15 +37,6 @@
     a {
         text-decoration: none;
         color: black;
-    }
-    section {
-        width: 100%;
-        max-width: var(--mainwidth);
-        height: 500px;
-
-        display: flex;
-        justify-content: center;
-        position: relative;
     }
     footer {
         width: 100%;
@@ -89,9 +80,64 @@
     }
     /*head & foot*/
 
+    section {
+        width: 100%;
+        max-width: var(--mainwidth);
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+        position: relative;
+        padding: 50px 0;
+    }
+    img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+    .section_head {
+        width: 100%;
+
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: end;
+        gap: 10px;
+    }
+    .section_head span {
+        color: grey;
+    }
+    .section_head div {
+        flex: 1;
+        height: 2px;
+        background: var(--col01);
+        margin-bottom: 2px;
+    }
+    .container {
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(4,1fr);
+        gap: 20px;
+    }
+    .card {
+        width: 100%;
+        height: 300px;
+        background: pink;
+    }
+    .pic_home {
+        width: 100%;
+        height: 50vh;
+        background: gray;
+        overflow: hidden;
+    }
+
     @media (max-width: 768px) {
         .footbar {
             grid-template-columns: 1fr;
+        }
+        .container {
+            grid-template-columns: repeat(2,1fr);
         }
     }
 </style>
@@ -105,7 +151,34 @@
         </div>
         <div class="line head"></div>
     </header>
-    <section>testsection
+    <section>
+        <div class="pic_home"><img src="images/images001.jpg" alt="picture"></div>
+    </section>
+    <section>
+        <div class="section_head">
+            <h2>Comic</h2>
+            <div></div>
+            <span>4 projects</span>
+        </div>
+        <div class="container">
+            <div class="card">1</div>
+            <div class="card">1</div>
+            <div class="card">1</div>
+            <div class="card">1</div>
+        </div>
+    </section>
+    <section>
+        <div class="section_head">
+            <h2>Illustration</h2>
+            <div></div>
+            <span>4 projects</span>
+        </div>
+        <div class="container">
+            <div class="card">1</div>
+            <div class="card">1</div>
+            <div class="card">1</div>
+            <div class="card">1</div>
+        </div>
     </section>
     <footer>
         <div class="line foot"></div>

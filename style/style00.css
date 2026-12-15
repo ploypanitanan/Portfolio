@@ -1,3 +1,4 @@
+*{margin: 0; padding: 0; box-sizing: border-box;}
 :root {
     --mainwidth: 1080px;
     --padtop: 0px;
