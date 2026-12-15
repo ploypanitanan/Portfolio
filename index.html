@@ -1,32 +1,129 @@
 <!DOCTYPE html>
 <html>
-<head></head>
+<head>
+    <link rel="stylesheet" href="style/style00.css">
+</head>
 <style>
     *{margin: 0; padding: 0; box-sizing: border-box;}
     body {
         display: flex;
         flex-direction: column;
-        justify-content: center;
         align-items: center;
-        background: white;
+        padding: var(--padtop) var(--padside);
     }
     header {
-        padding: 20px 60px;
+        width: 100%;
+        max-width: var(--mainwidth);
+        position: relative;
+
+        display: flex;
+        justify-content: center;
+    }
+    .headbar {
         width: 100%;
         display: flex;
         justify-content: space-between;
-        border-bottom: 1px solid black;
+        align-items: center;
+        padding: 10px 0;
+    }
+    nav {
+        display: flex;
+        font-size: 18px;
+        font-weight: 500;
+        gap: 30px;
+    }
+    a {
+        text-decoration: none;
+        color: black;
+    }
+    section {
+        width: 100%;
+        max-width: var(--mainwidth);
+        height: 500px;
+
+        display: flex;
+        justify-content: center;
+        position: relative;
+    }
+    footer {
+        width: 100%;
+        max-width: var(--mainwidth);
+        position: relative;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .footbar {
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(3,1fr);
+        padding: 30px 0;
+        gap: 30px;
+    }
+    .foottext {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+    .foottext h4 {
+        font-weight: 600;
+        color: rgb(80, 80, 80);
+    }
+    .foottext span {
+        color: rgb(120, 120, 120);
+    }
+    .line {
+        width: 100vw;
+        height: 1px;
+        position: absolute;
+        background: var(--col01);
+    }
+    .head {
+        bottom: 0px;
+    }
+    .foot {
+        top: 0px;
+    }
+    /*head & foot*/
+
+    @media (max-width: 768px) {
+        .footbar {
+            grid-template-columns: 1fr;
+        }
     }
 </style>
 <body>
     <header>
-        <div>LOGO</div>
-        <nav>
-            <a href="">Home</a>
-            <a href="">Projects</a>
-            <a href="">Contact</a>
-        </nav>
+        <div class="headbar">
+            <div><h2>PortFolio</h2></div>
+            <nav>
+            <a href="index.html">Work</a>
+            </nav>
+        </div>
+        <div class="line head"></div>
     </header>
-    <h1> Let's do today basic</h1>
+    <section>testsection
+    </section>
+    <footer>
+        <div class="line foot"></div>
+        <div class="footbar">
+            <div class="foottext">
+                <h4>Contact</h4>
+                <span>Ploy Panitanan Kh.</span>
+                <span>(+66) 098-256-4240</span>
+                <span>ploypanitanan@gmail.com</span>
+            </div>
+            <div class="foottext">
+                <h4>Location</h4>
+                <span>Rama 2, Ratburana</span>
+                <span>Bangkok, Thailand</span>
+            </div>
+            <div class="foottext">
+                <h4>Social Media</h4>
+                <span>Instagram: Poyofview</span>
+            </div>
+        </div>
+    </footer>
 </body>
 </html>
